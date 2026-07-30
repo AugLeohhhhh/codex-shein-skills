@@ -1,0 +1,4 @@
+interface:
+  display_name: "SHEIN 草稿自动上品"
+  short_description: "按 SKC、标题表和图片批量创建 SHEIN 草稿"
+  default_prompt: "Use $shein-draft-publisher to create validated SHEIN product drafts from a source SKC, title workbook, and image folder."
